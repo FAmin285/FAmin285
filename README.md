@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 👋 Hi, I'm Fahad!
 👨🏻‍🎓  Current student at Northeastern Illinois University, Chicago IL<br>📜  Studying to get a Bachelors in computer Science<br>💻  Creating small-scale coding projects to perfect ,y coding skills<br>💭  Studying to get into SWE and Data Analytics for sports
 
 
